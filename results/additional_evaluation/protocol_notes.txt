@@ -1,0 +1,7 @@
+ADDITIONAL EVALUATION - METHODS NOTE
+
+This additional comparison is separate from the seven-model experiment in the manuscript. It used compact RFA and U-Net implementations, pretrained LaMa, Telea, and compact gated- and partial-convolution implementations. It used 1,058 reference images, a visually grouped image split, and nine synthetic masks per test image. The masks covered corner, edge, and multi-region patterns in three area bands. The test set contained 1,341 masked cases grouped into 148 visually similar image groups.
+
+Three independent training runs were completed for the compact RFA and compact U-Net implementations. The other methods were evaluated once. Confidence intervals were calculated by resampling the visually similar image groups. The grouping is not based on verified archaeological catalogue identifiers, so residual overlap between views of the same object cannot be ruled out.
+
+The additional results are not pooled with the seven-model results because the model implementations, training configuration, and test split differ. The five naturally fragmented images were used only for approximate mask-geometry measurements. They were not used to claim restoration accuracy.
