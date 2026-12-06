@@ -1,0 +1,5 @@
+mask_set,count,area_min_percent,area_median_percent,area_max_percent
+Synthetic corner masks,447,15.1,30.15,49.85
+Synthetic edge masks,447,15.25,29.86,49.13
+Synthetic multi-region masks,447,15.42,30.31,49.94
+Five naturally fragmented images,5,6.45,15.82,27.74
